@@ -1,0 +1,5 @@
+flask>=2.2
+faker
+python-dotenv
+gunicorn; sys_platform != "win32"
+waitress; sys_platform == "win32"
